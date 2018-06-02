@@ -1,5 +1,6 @@
 > @todo write me
 > - Use markdown header levels to denote linkable sections
+>   - remember to update the TOC and sidebar if updating sections
 > - White paper should exist as this single wiki page
 > - Store images in the github repository and reference directly
 
