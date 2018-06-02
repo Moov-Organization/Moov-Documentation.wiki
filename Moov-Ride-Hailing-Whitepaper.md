@@ -1,0 +1,19 @@
+> @todo write me
+> - Use markdown header levels to denote linkable sections
+> - White paper should exist as this single wiki page
+> - Store images in the github repository and reference directly
+
+# Introduction
+@todo populate
+
+# History
+@todo this is a new section entirely
+
+# Design Decision Background
+@todo populate
+
+# Ride Hailing Protocol Version 1
+@todo populate with new info
+@todo this protocol needs a proper name
+
+@todo determine what other sections need to be here
